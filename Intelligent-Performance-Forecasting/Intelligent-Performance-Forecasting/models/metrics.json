@@ -1,0 +1,59 @@
+{
+  "best_model": "Linear Regression",
+  "models": [
+    {
+      "model_name": "Linear Regression",
+      "mae": 2.2676,
+      "rmse": 3.0553,
+      "r2": 0.9329
+    },
+    {
+      "model_name": "Random Forest Regressor",
+      "mae": 3.6,
+      "rmse": 4.6552,
+      "r2": 0.8443
+    },
+    {
+      "model_name": "Decision Tree Regressor",
+      "mae": 5.6954,
+      "rmse": 7.1275,
+      "r2": 0.6351
+    }
+  ],
+  "feature_importances": {
+    "attendance_pct": 0.0941,
+    "previous_marks": 0.3284,
+    "assignment_score": 0.1392,
+    "study_hours_per_week": 0.0571,
+    "participation_score": 0.0605,
+    "math_score": 0.0536,
+    "science_score": 0.0637,
+    "english_score": 0.0693,
+    "computing_score": 0.1341
+  },
+  "dataset_stats": {
+    "record_count": 100,
+    "train_count": 80,
+    "test_count": 20,
+    "feature_means": {
+      "attendance_pct": 80.06,
+      "previous_marks": 69.24,
+      "assignment_score": 70.0,
+      "study_hours_per_week": 18.17,
+      "participation_score": 66.78,
+      "math_score": 68.29,
+      "science_score": 70.47,
+      "english_score": 69.43,
+      "computing_score": 71.72
+    },
+    "target_mean": 70.32,
+    "target_min": 45.2,
+    "target_max": 96.5,
+    "cleaning_report": {
+      "rows": 100,
+      "duplicates_removed": 0,
+      "missing_values_filled": 0,
+      "out_of_range_clipped": 0
+    }
+  }
+}
